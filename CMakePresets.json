@@ -1,0 +1,11 @@
+{
+  "version": 6,
+  "include": ["cmake/base.json"],
+  "buildPresets": [
+    {
+      "name": "Clang+Ninja-RelWithDebInfo",
+      "configurePreset": "Clang+Ninja",
+      "configuration": "RelWithDebInfo"
+    }
+  ]
+}
